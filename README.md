@@ -8,8 +8,9 @@ Portale didattico personale del Prof. Michele Salvemini, docente di Informatica 
 
 ## Accesso e versione
 
-- URL previsto: https://micsalv.github.io/ (portale non ancora pubblicato).
-- Prima versione proposta: v1.0.0, in preparazione. Nessuna release pubblicata.
+- **Portale online:** [SALVEMINI / LAB](https://micsalv.github.io/).
+- **Versione stabile:** [v1.0.0](https://github.com/micsalv/micsalv.github.io/releases/tag/V1.0.0), pubblicata il 10 dicembre 2026.
+- **Versione in preparazione:** v1.1.0 — adeguamento dell'identità grafica istituzionale al Brand Kit v1.1.
 - Per lezioni, dispense e consegne delle classi del docente: [Google Classroom](https://classroom.google.com/).
 
 ## Risorse e metodo
@@ -41,7 +42,7 @@ python tools/serve.py
 
 Aprire http://127.0.0.1:8000/. Per fermare il server, Ctrl+C. Su Windows usare `py` se `python` non è disponibile. Per i test URL, se Node.js è installato: `node --test tests/test_catalog_url.cjs`. Per registrare un'esecuzione di sviluppo con ambiente e riferimenti Git: `python tools/run-development-checks.py`.
 
-Modificare il catalogo e i template, non i blocchi GENERATED. `--check` verifica senza scrivere. `ROBOTS_POLICY` in `tools/site-config.json` accetta `preview` (blocco della scansione del percorso) o `public` (scansione consentita e sitemap); la configurazione candidata è `public`. Il file robots.txt agisce alla radice dell'host, non è un controllo di accesso; un eventuale deployment in sottopercorso richiede coordinamento con la politica dell'host. La pubblicazione richiede autorizzazione distinta.
+Modificare il catalogo e i template, non i blocchi GENERATED. `--check` verifica senza scrivere. `ROBOTS_POLICY` in `tools/site-config.json` accetta `preview` (blocco della scansione del percorso) o `public` (scansione consentita e sitemap); la configurazione del portale è `public`. Il file robots.txt agisce alla radice dell'host, non è un controllo di accesso; un eventuale deployment in sottopercorso richiede coordinamento con la politica dell'host. La pubblicazione richiede autorizzazione distinta.
 
 ### Recupero del sincronizzatore
 
