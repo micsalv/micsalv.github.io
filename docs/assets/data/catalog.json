@@ -1,0 +1,374 @@
+{
+    "metadati": {
+        "versioneSchema": "1.0"
+    },
+    "ambiti": [
+        {
+            "id": "fondamenti",
+            "titolo": "Fondamenti di Informatica"
+        },
+        {
+            "id": "sistemi-di-numerazione",
+            "titolo": "Sistemi di numerazione"
+        },
+        {
+            "id": "c",
+            "titolo": "Programmazione C"
+        },
+        {
+            "id": "cpp",
+            "titolo": "Programmazione C++"
+        },
+        {
+            "id": "html-css",
+            "titolo": "HTML e CSS"
+        }
+    ],
+    "tipologie": [
+        {
+            "id": "strumento-interattivo",
+            "titolo": "Strumento interattivo"
+        },
+        {
+            "id": "escape-room",
+            "titolo": "Escape room"
+        },
+        {
+            "id": "flashcard",
+            "titolo": "Flashcard"
+        }
+    ],
+    "risorse": [
+        {
+            "id": "swappybase",
+            "ordine": 1,
+            "stato": "attiva",
+            "titolo": "SwappyBase",
+            "descrizione": "Esercitati con le conversioni numeriche e controlla i risultati ottenuti con il calcolo manuale.",
+            "ambito": "sistemi-di-numerazione",
+            "tipologia": "strumento-interattivo",
+            "argomenti": [
+                "Conversioni tra basi; calcolo manuale prima della verifica"
+            ],
+            "annualita": [],
+            "prerequisiti": [
+                "Basi posizionali"
+            ],
+            "autore": "Michele Salvemini",
+            "licenza": {
+                "id": "MIT"
+            },
+            "url": "https://micsalv.github.io/convertitori-binari/",
+            "versione": "2.1.0",
+            "consistenza": {
+                "quantita": 3,
+                "unita": "moduli"
+            },
+            "moduli": [
+                {
+                    "id": "binario-decimale",
+                    "titolo": "Binario–decimale",
+                    "descrizione": "Conversioni tra binario e decimale."
+                },
+                {
+                    "id": "base-n",
+                    "titolo": "Base N–decimale",
+                    "descrizione": "Conversioni tra base N e decimale."
+                },
+                {
+                    "id": "potenze-di-2",
+                    "titolo": "Potenze di 2",
+                    "descrizione": "Conversioni tra binario e basi potenze di 2."
+                }
+            ]
+        },
+        {
+            "id": "il-laboratorio-del-codice-perduto",
+            "ordine": 2,
+            "stato": "attiva",
+            "titolo": "Il Laboratorio del Codice Perduto",
+            "descrizione": "Risolvi enigmi in C per consolidare la lettura delle espressioni e il tracciamento delle variabili.",
+            "ambito": "c",
+            "tipologia": "escape-room",
+            "argomenti": [
+                "Assegnazioni composte, incrementi/decrementi"
+            ],
+            "annualita": [
+                2,
+                3
+            ],
+            "prerequisiti": [
+                "Variabili",
+                "Operatori aritmetici"
+            ],
+            "autore": "Michele Salvemini",
+            "licenza": {
+                "id": "CC-BY-NC-ND-4.0"
+            },
+            "url": "https://micsalv.github.io/didattica-informatica/c/escape-room/il-laboratorio-del-codice-perduto/",
+            "versione": "2.2",
+            "consistenza": {
+                "quantita": 15,
+                "unita": "enigmi"
+            },
+            "durata": {
+                "minuti": 45,
+                "tipo": "massima"
+            }
+        },
+        {
+            "id": "la-notte-del-lupo-rand",
+            "ordine": 3,
+            "stato": "attiva",
+            "titolo": "La Notte del Lupo Rand",
+            "descrizione": "Ripassa la struttura sequenza in C attraverso una serie di enigmi di programmazione.",
+            "ambito": "c",
+            "tipologia": "escape-room",
+            "argomenti": [
+                "Sequenza, I/O, divisione, cast, ASCII, rand"
+            ],
+            "annualita": [],
+            "prerequisiti": [
+                "Struttura sequenza in C"
+            ],
+            "autore": "Michele Salvemini",
+            "licenza": {
+                "id": "CC-BY-NC-ND-4.0"
+            },
+            "url": "https://micsalv.github.io/didattica-informatica/c/escape-room/la-notte-del-lupo-rand/",
+            "versione": "1.0",
+            "consistenza": {
+                "quantita": 20,
+                "unita": "enigmi"
+            },
+            "durata": {
+                "minuti": 60,
+                "tipo": "massima"
+            }
+        },
+        {
+            "id": "il-codice-di-babbo-natale",
+            "ordine": 4,
+            "stato": "attiva",
+            "titolo": "Il Codice di Babbo Natale",
+            "descrizione": "Metti alla prova la capacità di leggere condizioni e prevedere le decisioni di un programma in C++.",
+            "ambito": "cpp",
+            "tipologia": "escape-room",
+            "argomenti": [
+                "Selezione e operatori logici"
+            ],
+            "annualita": [],
+            "prerequisiti": [
+                "Selezione",
+                "Operatori logici"
+            ],
+            "autore": "Michele Salvemini",
+            "licenza": {
+                "id": "CC-BY-NC-ND-4.0"
+            },
+            "url": "https://micsalv.github.io/didattica-informatica/cpp/escape-room/il-codice-di-babbo-natale/",
+            "versione": "1.0",
+            "consistenza": {
+                "quantita": 20,
+                "unita": "enigmi"
+            },
+            "durata": {
+                "minuti": 60,
+                "tipo": "massima"
+            }
+        },
+        {
+            "id": "il-guastafeste-verde",
+            "ordine": 5,
+            "stato": "attiva",
+            "titolo": "Il Guastafeste Verde",
+            "descrizione": "Consolida l’uso di procedure e funzioni in C++ risolvendo enigmi di programmazione.",
+            "ambito": "cpp",
+            "tipologia": "escape-room",
+            "argomenti": [
+                "Procedure e funzioni"
+            ],
+            "annualita": [
+                3
+            ],
+            "prerequisiti": [
+                "Selezione",
+                "Operatori logici",
+                "Iterazione",
+                "Procedure e funzioni"
+            ],
+            "autore": "Michele Salvemini",
+            "licenza": {
+                "id": "CC-BY-NC-ND-4.0"
+            },
+            "url": "https://micsalv.github.io/didattica-informatica/cpp/escape-room/il-guastafeste-verde/",
+            "versione": "1.0",
+            "consistenza": {
+                "quantita": 20,
+                "unita": "enigmi"
+            },
+            "durata": {
+                "minuti": 60,
+                "tipo": "stimata"
+            }
+        },
+        {
+            "id": "la-squadra-anti-spettri",
+            "ordine": 6,
+            "stato": "attiva",
+            "titolo": "La Squadra Anti-Spettri",
+            "descrizione": "Ripassa i componenti dell’elaboratore e il funzionamento del sistema operativo attraverso gli enigmi.",
+            "ambito": "fondamenti",
+            "tipologia": "escape-room",
+            "argomenti": [
+                "Architettura elaboratori e SO"
+            ],
+            "annualita": [
+                1
+            ],
+            "prerequisiti": [
+                "Architettura degli elaboratori",
+                "Sistema operativo"
+            ],
+            "autore": "Michele Salvemini",
+            "licenza": {
+                "id": "CC-BY-NC-ND-4.0"
+            },
+            "url": "https://micsalv.github.io/didattica-informatica/fondamenti-informatica/escape-room/squadra-anti-spettri/",
+            "versione": "1.0",
+            "consistenza": {
+                "quantita": 20,
+                "unita": "enigmi"
+            },
+            "durata": {
+                "minuti": 45,
+                "tipo": "massima"
+            }
+        },
+        {
+            "id": "le-carte-della-squadra",
+            "ordine": 7,
+            "stato": "attiva",
+            "titolo": "Le Carte della Squadra",
+            "descrizione": "Ripassa l’architettura degli elaboratori e i sistemi operativi con le flashcard.",
+            "ambito": "fondamenti",
+            "tipologia": "flashcard",
+            "argomenti": [
+                "Architettura elaboratori e SO"
+            ],
+            "annualita": [
+                1
+            ],
+            "prerequisiti": [
+                "Architettura degli elaboratori",
+                "Sistema operativo"
+            ],
+            "autore": "Michele Salvemini",
+            "licenza": {
+                "id": "CC-BY-NC-ND-4.0"
+            },
+            "url": "https://micsalv.github.io/didattica-informatica/fondamenti-informatica/flashcard/squadra-anti-spettri/",
+            "versione": "1.1",
+            "consistenza": {
+                "quantita": 44,
+                "unita": "carte"
+            }
+        },
+        {
+            "id": "la-cripta-del-conte-markup",
+            "ordine": 8,
+            "stato": "attiva",
+            "titolo": "La Cripta del Conte Markup",
+            "descrizione": "Consolida la conoscenza della struttura delle pagine web risolvendo enigmi HTML.",
+            "ambito": "html-css",
+            "tipologia": "escape-room",
+            "argomenti": [
+                "HTML5"
+            ],
+            "annualita": [],
+            "prerequisiti": [
+                "HTML già affrontato"
+            ],
+            "autore": "Michele Salvemini",
+            "licenza": {
+                "id": "CC-BY-NC-ND-4.0"
+            },
+            "url": "https://micsalv.github.io/didattica-informatica/html/escape-room/la-cripta-del-conte-markup/",
+            "versione": "1.1",
+            "consistenza": {
+                "quantita": 20,
+                "unita": "enigmi"
+            },
+            "durata": {
+                "minuti": 60,
+                "tipo": "massima"
+            }
+        },
+        {
+            "id": "il-villaggio-di-mastro-div",
+            "ordine": 9,
+            "stato": "attiva",
+            "titolo": "Il Villaggio di Mastro Div",
+            "descrizione": "Esercitati nell’interpretazione delle regole di stile e del layout delle pagine web.",
+            "ambito": "html-css",
+            "tipologia": "escape-room",
+            "argomenti": [
+                "CSS3, box model, posizionamento"
+            ],
+            "annualita": [
+                4
+            ],
+            "prerequisiti": [
+                "HTML e CSS già affrontati"
+            ],
+            "autore": "Michele Salvemini",
+            "licenza": {
+                "id": "CC-BY-NC-ND-4.0"
+            },
+            "url": "https://micsalv.github.io/didattica-informatica/html/escape-room/il-villaggio-di-mastro-div/",
+            "versione": "1.0",
+            "consistenza": {
+                "quantita": 20,
+                "unita": "enigmi"
+            },
+            "durata": {
+                "minuti": 60,
+                "tipo": "stimata"
+            }
+        }
+    ],
+    "relazioni": [
+        {
+            "id": "rel-001",
+            "origine": "le-carte-della-squadra",
+            "destinazione": "la-squadra-anti-spettri",
+            "tipo": "complementarita",
+            "reciproca": true,
+            "motivazione": "Ripasso con carte e applicazione tramite enigmi."
+        },
+        {
+            "id": "rel-002",
+            "origine": "la-notte-del-lupo-rand",
+            "destinazione": "il-laboratorio-del-codice-perduto",
+            "tipo": "approfondimento",
+            "reciproca": false,
+            "motivazione": "Dalla sequenza al tracciamento e agli operatori composti."
+        },
+        {
+            "id": "rel-003",
+            "origine": "il-codice-di-babbo-natale",
+            "destinazione": "il-guastafeste-verde",
+            "tipo": "progressione",
+            "reciproca": false,
+            "motivazione": "Dalla selezione alle funzioni; iterazione come prerequisito intermedio."
+        },
+        {
+            "id": "rel-004",
+            "origine": "la-cripta-del-conte-markup",
+            "destinazione": "il-villaggio-di-mastro-div",
+            "tipo": "progressione",
+            "reciproca": false,
+            "motivazione": "Dalla struttura HTML allo stile CSS."
+        }
+    ]
+}

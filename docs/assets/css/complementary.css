@@ -1,0 +1,56 @@
+/* MS-05 — stili circoscritti alle pagine complementari. */
+.complementary .page-intro { margin-bottom:32px; }
+.complementary .page-intro h1 { font-size:clamp(2rem,4vw,2.7rem); }
+.complementary .eyebrow,.section-label { color:var(--accent-text); text-transform:uppercase; font-weight:700; font-size:15px; }
+.complementary p { color:var(--muted); }
+.complementary .eyebrow,.complementary .section-label { color:var(--accent-text); margin-bottom:8px; }
+.content-panel { min-width:0; border:1px solid var(--border); background:var(--panel); border-radius:5px; padding:20px; }
+.content-panel p:last-child { margin-bottom:0; }
+.school-panel { border-inline-start:4px solid var(--orange); margin-bottom:24px; }
+.school-panel p:not(.section-label) { max-width:790px; }
+.school-panel .button { min-width:min(240px,100%); }
+.complementary-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.complementary-grid h2 { font-size:1.55rem; }
+main.project-page:not(.home) { width:100%; margin-top:0; }
+.project-hero { padding:32px 0 42px; background:var(--bg); color:var(--text); }
+.project-hero .eyebrow { color:var(--muted); }
+.project-hero p:last-child { margin:24px 0 0; }
+.project-content { display:grid; gap:28px; padding-block:28px 8px; }
+.author-grid { display:grid; grid-template-columns:minmax(0,300px) minmax(0,1fr); align-items:start; gap:40px; }
+.author-portrait { margin:0; }
+.author-portrait img { display:block; width:100%; max-width:300px; }
+.author-grid .author-role { color:var(--accent-text); font-weight:700; }
+.principle-list { padding-inline-start:1.4em; margin:0; }
+.principle-list li { margin-block:6px; }
+.principle-list li::marker { color:var(--accent-text); }
+.dimension-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
+.dimension-grid .content-panel { padding:14px; }
+.dimension-grid h3 { font-size:1.12rem; }
+.dimension-grid p { font-size:16px; }
+.information-grid { display:grid; grid-template-columns:minmax(0,280px) minmax(0,1fr); gap:40px; align-items:start; }
+.page-index h2 { font-size:1.15rem; }
+.page-index ul { list-style:none; margin:0; padding:0; }
+.page-index a { display:flex; align-items:center; min-height:48px; font-size:16px; }
+.information-content section { border-bottom:1px solid var(--border); padding-block:24px; }
+.information-content section:first-child { padding-top:0; }
+.information-content h2 { font-size:1.6rem; }
+.information-content p:last-child { margin-bottom:0; }
+.license-panel { margin-bottom:12px; padding:14px; }
+.license-panel h3 { font-size:1.12rem; margin-bottom:4px; }
+.information-content code { overflow-wrap:anywhere; }
+.not-found { padding-block:32px; }
+.not-found p { max-width:720px; }
+@media (max-width:850px) {
+    .information-grid { grid-template-columns:1fr; gap:24px; }
+    .dimension-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .author-grid { gap:24px; grid-template-columns:minmax(0,240px) minmax(0,1fr); }
+}
+@media (max-width:600px) {
+    .complementary-grid,.author-grid,.dimension-grid { grid-template-columns:1fr; gap:16px; }
+    .author-portrait { max-width:280px; }
+    .content-panel { padding:16px; }
+    .school-panel .button { width:100%; }
+    .project-hero { padding-block:26px; }
+    .project-content { gap:24px; }
+    .information-content h2 { font-size:1.4rem; }
+}

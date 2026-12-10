@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.sync-recovery/
+.sync-*.tmp
+.vscode/
+.DS_Store
+Thumbs.db
