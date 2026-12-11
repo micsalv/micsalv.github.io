@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## Non rilasciato — v1.1.0
+## v1.1.0 — 2026-12-11 (versione del portale)
 
 ### Identità grafica
 
@@ -17,12 +17,16 @@
 
 ### Compatibilità
 
-- Nessuna modifica prevista alle funzionalità didattiche, al catalogo delle risorse e alla navigazione.
+- Nessuna modifica alle funzionalità didattiche, al catalogo delle risorse e alla navigazione.
 - Conservazione degli URL, dei collegamenti alle applicazioni, dell'architettura tecnica e delle licenze esistenti.
 
 ### Collaudo e limiti
 
-- Collaudo applicativo e verifica delle anteprime pubbliche da completare.
+- Catalogo valido (9 risorse); sincronizzazione senza divergenze; test Python 46/46 e JavaScript 15/15 eseguiti dal docente, con output analizzato dall'assistente.
+- Collaudo manuale riferito dal docente: 18/18; integrità asset verificata tramite 16/16 hash Git; diff limitato ai 18 file previsti prima del consolidamento finale.
+- Deployment del rebranding e favicon Fusion confermati dalle evidenze del docente; Social Preview del repository aggiornata su conferma del docente. Verifiche online conclusive e anteprime effettive da completare.
+- Data indicata per il consolidamento della versione del portale; data della release GitHub risultante dalla pubblicazione effettiva.
+- Su Windows usare `git fetch --no-tags` o `git pull --no-tags` per evitare il conflitto tra i due tag storici conservati.
 - Conservata la riserva sulla leggibilità della favicon a 16 px.
 
 ## v1.0.0 — 2026-12-10
