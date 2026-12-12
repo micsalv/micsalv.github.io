@@ -335,6 +335,41 @@
                 "minuti": 60,
                 "tipo": "stimata"
             }
+        },
+        {
+            "id": "il-natale-di-ebenezer-byte",
+            "ordine": 10,
+            "stato": "attiva",
+            "titolo": "Il Natale di Ebenezer Byte",
+            "descrizione": "Affronta 20 enigmi progressivi in una storia natalizia per esercitarti nella lettura del codice C e consolidare la struttura di selezione.",
+            "ambito": "c",
+            "tipologia": "escape-room",
+            "argomenti": [
+                "Struttura selezione: if, if-else, else if, selezioni annidate",
+                "Confronti, input/output, caratteri e numeri casuali"
+            ],
+            "annualita": [
+                2,
+                3
+            ],
+            "prerequisiti": [
+                "Struttura sequenza e selezione in C",
+                "Input/output, confronti, caratteri e generazione di valori casuali già affrontati"
+            ],
+            "autore": "Michele Salvemini",
+            "licenza": {
+                "id": "CC-BY-NC-ND-4.0"
+            },
+            "url": "https://micsalv.github.io/didattica-informatica/c/escape-room/il-natale-di-ebenezer-byte/",
+            "versione": "1.0.0",
+            "consistenza": {
+                "quantita": 20,
+                "unita": "enigmi"
+            },
+            "durata": {
+                "minuti": 60,
+                "tipo": "stimata"
+            }
         }
     ],
     "relazioni": [

@@ -15,7 +15,7 @@ Portale didattico personale del Prof. Michele Salvemini, docente di Informatica 
 
 ## Risorse e metodo
 
-Cinque pagine: Home, Laboratori, Didattica, Il progetto, Informazioni e licenze. Il catalogo riunisce nove risorse interattive già ospitate nei repository originali: [SwappyBase](https://github.com/micsalv/convertitori-binari) e [escape room e flashcard](https://github.com/micsalv/didattica-informatica). Le attività sono organizzate per ambito, tipologia e annualità, con indicazioni sui prerequisiti; sono destinate all'esercitazione e al ripasso, non alla valutazione sommativa. SwappyBase comprende tre moduli di conversione. La biblioteca documentale sarà sviluppata progressivamente.
+Cinque pagine: Home, Laboratori, Didattica, Il progetto, Informazioni e licenze. Il catalogo riunisce dieci risorse interattive già ospitate nei repository originali: [SwappyBase](https://github.com/micsalv/convertitori-binari) e [escape room e flashcard](https://github.com/micsalv/didattica-informatica). Le attività sono organizzate per ambito, tipologia e annualità, con indicazioni sui prerequisiti; sono destinate all'esercitazione e al ripasso, non alla valutazione sommativa. SwappyBase comprende tre moduli di conversione. La biblioteca documentale sarà sviluppata progressivamente.
 
 Il sito dispone di tema automatico, chiaro e scuro e navigazione adattiva. Il catalogo e i collegamenti essenziali restano disponibili senza JavaScript.
 

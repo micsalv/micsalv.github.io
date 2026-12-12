@@ -204,7 +204,7 @@ def validate_css_urls(base):
 
 
 def home_tiles(data, base):
-    area_info = {'fondamenti':('chip','Architettura e sistemi operativi'), 'sistemi-di-numerazione':('numbers','Rappresentazione e conversioni'), 'c':('code','Sequenza e operatori'), 'cpp':('code','Selezione, procedure e funzioni'), 'html-css':('browser','Struttura, forma e stile')}
+    area_info = {'fondamenti':('chip','Architettura e sistemi operativi'), 'sistemi-di-numerazione':('numbers','Rappresentazione e conversioni'), 'c':('code','Sequenza, selezione e operatori'), 'cpp':('code','Selezione, procedure e funzioni'), 'html-css':('browser','Struttura, forma e stile')}
     type_info = {'strumento-interattivo':('calculator','Strumenti interattivi','Comprendi e verifica'), 'escape-room':('puzzle','Escape room','Risolvi gli enigmi'), 'flashcard':('cards','Flashcard','Ripassa e consolida')}
     result = ['<section class="container home-section" aria-labelledby="ambiti"><h2 id="ambiti">Che cosa vuoi approfondire?</h2><div class="tile-grid">']
     for area in data['ambiti']:

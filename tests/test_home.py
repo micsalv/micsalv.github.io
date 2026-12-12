@@ -31,7 +31,8 @@ class HomeTests(unittest.TestCase):
         self.assertEqual(len(areas), 5)
         self.assertEqual(len(types), 3)
         self.assertEqual(len(set(areas + types)), 8)
-        self.assertEqual(self.home.count('2 risorse · Esplora'), 4)
+        self.assertEqual(self.home.count('2 risorse · Esplora'), 3)
+        self.assertEqual(self.home.count('3 risorse · Esplora'), 1)
         self.assertEqual(self.home.count('1 risorsa · Esplora'), 1)
 
     def test_shared_structure(self):

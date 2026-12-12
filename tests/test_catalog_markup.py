@@ -49,7 +49,7 @@ class CatalogMarkupTests(unittest.TestCase):
 
     def test_one_card_per_resource(self):
         ids = [card['attrs']['id'] for card in self.parser.cards]
-        self.assertEqual(len(ids), 9)
+        self.assertEqual(len(ids), 10)
         self.assertEqual(set(ids), {r['id'] for r in self.data['risorse']})
 
     def test_native_disclosure_and_launch(self):
