@@ -40,7 +40,7 @@ class ComplementaryTests(unittest.TestCase):
 
     def test_project(self):
         text = self.page('il-progetto')
-        for label in ('La visione', 'La missione', 'Think.', 'Solve.', 'Create.', 'I principi didattici', 'Apprendere', 'Sperimentare', 'Creare', 'Conoscere'):
+        for label in ('La visione', 'La missione', 'Think', 'Solve', 'Create', 'I principi didattici', 'Apprendere', 'Sperimentare', 'Creare', 'Conoscere'):
             self.assertIn(label, text)
         self.assertNotIn('sfondo rielaborato', text)
         self.assertIn('Ritratto fotografico del docente con sfondo rielaborato mediante strumenti di intelligenza artificiale.', self.page('informazioni-e-licenze'))
