@@ -2,14 +2,14 @@
 
 # SALVEMINI / LAB
 
-**Computer Science Education — Think. Solve. Create.**
+**Computer Science Education — Think → Solve → Create**
 
 Portale didattico personale del Prof. Michele Salvemini, docente di Informatica presso il Liceo Scientifico – Scienze Applicate. Un ambiente dedicato alla comprensione, al problem solving e alla sperimentazione. Non è il sito istituzionale della scuola.
 
 ## Accesso e versione
 
 - **Portale online:** [SALVEMINI / LAB](https://micsalv.github.io/).
-- **Versione del portale:** v1.1.0 — adeguamento dell'identità grafica istituzionale al Brand Kit v1.1.
+- **Versione del portale:** v1.1.1 — integrazione di Ebenezer Byte. Candidato v1.1.2: rettifica editoriale non ancora rilasciata.
 - **Release:** [versioni ufficiali](https://github.com/micsalv/micsalv.github.io/releases); [versione precedente v1.0.0](https://github.com/micsalv/micsalv.github.io/releases/tag/V1.0.0), pubblicata il 10 dicembre 2026.
 - Per lezioni, dispense e consegne delle classi del docente: [Google Classroom](https://classroom.google.com/).
 
