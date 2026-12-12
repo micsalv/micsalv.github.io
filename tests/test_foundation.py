@@ -31,7 +31,7 @@ class CatalogTests(unittest.TestCase):
             for bad in ('{','{"x":1,"x":2}','{"x":NaN}'):
                 p.write_text(bad)
                 with self.assertRaises(ValueError): model.load_json(p)
-        self.assertEqual(len(model.validate(self.data,self.allowed)['risorse']),9)
+        self.assertEqual(len(model.validate(self.data,self.allowed)['risorse']),10)
     def test_dat02(self):
         self.invalid(lambda d:d['risorse'].append(d['risorse'][0]))
         self.invalid(lambda d:d['risorse'][0].update(id=''))
@@ -56,8 +56,8 @@ class CatalogTests(unittest.TestCase):
         self.invalid(lambda d:d['relazioni'].append(dict(d['relazioni'][0],id='rel-999')))
     def test_dat10(self): self.invalid(lambda d:d['risorse'][0]['moduli'].append(d['risorse'][0]['moduli'][0]))
     def test_dat11(self):
-        self.assertEqual([model.counts(self.data,'ambito',a['id']) for a in self.data['ambiti']],[2,1,2,2,2])
-        self.assertEqual([model.counts(self.data,'tipologia',a['id']) for a in self.data['tipologie']],[1,7,1])
+        self.assertEqual([model.counts(self.data,'ambito',a['id']) for a in self.data['ambiti']],[2,1,3,2,2])
+        self.assertEqual([model.counts(self.data,'tipologia',a['id']) for a in self.data['tipologie']],[1,8,1])
         self.assertEqual(sum(not r['annualita'] for r in self.data['risorse']),4)
     def test_dat13_structural(self): self.invalid(lambda d:d['risorse'][0].update(licenza={'id':'ignota'}))
     def test_dat14_structural(self): self.invalid(lambda d:d['risorse'][0].update(ultimaVerificaUrl='2026-12-09'))

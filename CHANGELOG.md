@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## Non rilasciato — candidato v1.1.1
+
+- Integrazione di Il Natale di Ebenezer Byte v1.0.0 nel catalogo: 20 enigmi sulla selezione in C, classi II–III dopo i prerequisiti.
+- Aggiornamento dei conteggi, della descrizione dell’ambito C e dei test del catalogo.
+
 ## v1.1.0 — 2026-12-11 (versione del portale)
 
 ### Identità grafica
