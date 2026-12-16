@@ -9,7 +9,7 @@ Portale didattico personale del Prof. Michele Salvemini, docente di Informatica 
 ## Accesso e versione
 
 - **Portale online:** [SALVEMINI / LAB](https://micsalv.github.io/).
-- **Versione del portale:** v1.1.1 — integrazione di Ebenezer Byte. Candidato v1.1.2: rettifica editoriale non ancora rilasciata.
+- **Versione del portale:** [v1.1.2](https://github.com/micsalv/micsalv.github.io/releases/tag/v1.1.2) — rettifica editoriale. Candidato v1.1.3: allineamento dei metadati del catalogo, non ancora rilasciato.
 - **Release:** [versioni ufficiali](https://github.com/micsalv/micsalv.github.io/releases); [versione precedente v1.0.0](https://github.com/micsalv/micsalv.github.io/releases/tag/V1.0.0), pubblicata il 10 dicembre 2026.
 - Per lezioni, dispense e consegne delle classi del docente: [Google Classroom](https://classroom.google.com/).
 

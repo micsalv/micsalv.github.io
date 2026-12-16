@@ -58,7 +58,8 @@ class CatalogTests(unittest.TestCase):
     def test_dat11(self):
         self.assertEqual([model.counts(self.data,'ambito',a['id']) for a in self.data['ambiti']],[2,1,3,2,2])
         self.assertEqual([model.counts(self.data,'tipologia',a['id']) for a in self.data['tipologie']],[1,8,1])
-        self.assertEqual(sum(not r['annualita'] for r in self.data['risorse']),4)
+        self.assertEqual(sum(not r['annualita'] for r in self.data['risorse']),0)
+        self.assertEqual([sum(year in r['annualita'] for r in self.data['risorse']) for year in range(1,6)], [3,4,5,2,1])
     def test_dat13_structural(self): self.invalid(lambda d:d['risorse'][0].update(licenza={'id':'ignota'}))
     def test_dat14_structural(self): self.invalid(lambda d:d['risorse'][0].update(ultimaVerificaUrl='2026-12-09'))
 
