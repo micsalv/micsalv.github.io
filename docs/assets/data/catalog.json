@@ -44,13 +44,17 @@
             "ordine": 1,
             "stato": "attiva",
             "titolo": "SwappyBase",
-            "descrizione": "Esercitati con le conversioni numeriche e controlla i risultati ottenuti con il calcolo manuale.",
+            "descrizione": "Esercitati con le conversioni numeriche e verifica il calcolo manuale: in classe prima per i sistemi di numerazione, in quinta per le conversioni binarie utili al calcolo degli indirizzi IPv4 e al subnetting.",
             "ambito": "sistemi-di-numerazione",
             "tipologia": "strumento-interattivo",
             "argomenti": [
-                "Conversioni tra basi; calcolo manuale prima della verifica"
+                "Conversioni tra basi; calcolo manuale prima della verifica",
+                "Conversioni binarie propedeutiche al calcolo degli indirizzi IPv4 e al subnetting (classe V)"
             ],
-            "annualita": [],
+            "annualita": [
+                1,
+                5
+            ],
             "prerequisiti": [
                 "Basi posizionali"
             ],
@@ -106,7 +110,7 @@
                 "id": "CC-BY-NC-ND-4.0"
             },
             "url": "https://micsalv.github.io/didattica-informatica/c/escape-room/il-laboratorio-del-codice-perduto/",
-            "versione": "2.2",
+            "versione": "2.3.0",
             "consistenza": {
                 "quantita": 15,
                 "unita": "enigmi"
@@ -127,7 +131,10 @@
             "argomenti": [
                 "Sequenza, I/O, divisione, cast, ASCII, rand"
             ],
-            "annualita": [],
+            "annualita": [
+                2,
+                3
+            ],
             "prerequisiti": [
                 "Struttura sequenza in C"
             ],
@@ -136,7 +143,7 @@
                 "id": "CC-BY-NC-ND-4.0"
             },
             "url": "https://micsalv.github.io/didattica-informatica/c/escape-room/la-notte-del-lupo-rand/",
-            "versione": "1.0",
+            "versione": "1.1.0",
             "consistenza": {
                 "quantita": 20,
                 "unita": "enigmi"
@@ -157,7 +164,10 @@
             "argomenti": [
                 "Selezione e operatori logici"
             ],
-            "annualita": [],
+            "annualita": [
+                2,
+                3
+            ],
             "prerequisiti": [
                 "Selezione",
                 "Operatori logici"
@@ -167,7 +177,7 @@
                 "id": "CC-BY-NC-ND-4.0"
             },
             "url": "https://micsalv.github.io/didattica-informatica/cpp/escape-room/il-codice-di-babbo-natale/",
-            "versione": "1.0",
+            "versione": "1.1.0",
             "consistenza": {
                 "quantita": 20,
                 "unita": "enigmi"
@@ -202,7 +212,7 @@
                 "id": "CC-BY-NC-ND-4.0"
             },
             "url": "https://micsalv.github.io/didattica-informatica/cpp/escape-room/il-guastafeste-verde/",
-            "versione": "1.0",
+            "versione": "1.1.0",
             "consistenza": {
                 "quantita": 20,
                 "unita": "enigmi"
@@ -235,7 +245,7 @@
                 "id": "CC-BY-NC-ND-4.0"
             },
             "url": "https://micsalv.github.io/didattica-informatica/fondamenti-informatica/escape-room/squadra-anti-spettri/",
-            "versione": "1.0",
+            "versione": "1.1.0",
             "consistenza": {
                 "quantita": 20,
                 "unita": "enigmi"
@@ -268,7 +278,7 @@
                 "id": "CC-BY-NC-ND-4.0"
             },
             "url": "https://micsalv.github.io/didattica-informatica/fondamenti-informatica/flashcard/squadra-anti-spettri/",
-            "versione": "1.1",
+            "versione": "1.2.0",
             "consistenza": {
                 "quantita": 44,
                 "unita": "carte"
@@ -285,7 +295,9 @@
             "argomenti": [
                 "HTML5"
             ],
-            "annualita": [],
+            "annualita": [
+                4
+            ],
             "prerequisiti": [
                 "HTML già affrontato"
             ],
@@ -294,7 +306,7 @@
                 "id": "CC-BY-NC-ND-4.0"
             },
             "url": "https://micsalv.github.io/didattica-informatica/html/escape-room/la-cripta-del-conte-markup/",
-            "versione": "1.1",
+            "versione": "1.2.0",
             "consistenza": {
                 "quantita": 20,
                 "unita": "enigmi"
@@ -326,7 +338,7 @@
                 "id": "CC-BY-NC-ND-4.0"
             },
             "url": "https://micsalv.github.io/didattica-informatica/html/escape-room/il-villaggio-di-mastro-div/",
-            "versione": "1.0",
+            "versione": "1.1.0",
             "consistenza": {
                 "quantita": 20,
                 "unita": "enigmi"

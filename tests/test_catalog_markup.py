@@ -52,6 +52,12 @@ class CatalogMarkupTests(unittest.TestCase):
         self.assertEqual(len(ids), 10)
         self.assertEqual(set(ids), {r['id'] for r in self.data['risorse']})
 
+    def test_annualita_coerenti_con_catalogo(self):
+        expected = {r['id']: ','.join(map(str, r['annualita'])) for r in self.data['risorse']}
+        actual = {card['attrs']['id']: card['attrs']['data-annualita'] for card in self.parser.cards}
+        self.assertEqual(actual, expected)
+        self.assertTrue(all(actual.values()))
+
     def test_native_disclosure_and_launch(self):
         urls = {r['id']: r['url'] for r in self.data['risorse']}
         for card in self.parser.cards:

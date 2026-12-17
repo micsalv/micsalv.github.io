@@ -1,6 +1,12 @@
 # CHANGELOG
 
-## Non rilasciato — candidato v1.1.2
+## Non rilasciato — candidato v1.1.3
+
+- Allineamento delle annualità e delle versioni delle dieci risorse ai repository originali e alle indicazioni del docente.
+- SwappyBase associata alle classi I e V, con finalità distinte; aggiornamento della scheda e dei test.
+- Nessuna modifica alle applicazioni, ai collegamenti o alla logica di filtraggio.
+
+## v1.1.2 — 2026-12-12
 
 - Rettifica del payoff istituzionale e dei titoli del metodo.
 - Consolidamento documentale della v1.1.1 già pubblicata.
